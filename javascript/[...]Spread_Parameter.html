@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>[...] Spread Parameter</h1>
+    <script>
+      const arr_1 = [10, 20, 30, 40];
+      const arr_2 = [50, 60, 70, 80, 90, 100];
+      const myName = 'Amit kumar'
+      // const joinedArray=[...arr_1,...arr_2,...myName]
+      // const arr_3 = arr_1.concat(arr_2)
+      const joinedArray = [...arr_1, ...arr_2];
+
+      // const user = {
+      //     Name:'Amit kumar'
+      //     ,Age:21
+      // }
+      // const updatedUser = {...user,city:'Ludhiana'}
+
+      function add() {
+        console.log(arguments);
+        let sum = 0;
+        for (let i = 0; i < arguments.length; i++) {
+          sum += arguments[i];
+        }
+        return sum;
+      }
+      add()
+    </script>
+  </body>
+</html>
